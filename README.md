@@ -1,11 +1,15 @@
 <div align="center">
 
+<img src="docs/banner.svg" alt="Multi-Agent Research System — plan, research, write, critique" width="100%" />
+
+<br/>
+
 # Multi-Agent Research System
 
-[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-green?logo=apache&logoColor=white)](LICENSE)
-[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-1C3C3C)](https://www.langchain.com/langgraph)
+[![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-green?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
+[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-1C3C3C?style=for-the-badge)](https://www.langchain.com/langgraph)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Plan+%E2%86%92+Research+%E2%86%92+Write+%E2%86%92+Critique;Tool-augmented+retrieval+%2B+safety+guardrails;Offline+benchmarking+with+LLM-as-a-Judge" alt="Typing SVG" />
 
